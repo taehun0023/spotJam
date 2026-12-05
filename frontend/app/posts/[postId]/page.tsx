@@ -29,5 +29,3 @@ export default function Page() {
       			</div>
     		</div>);
 };
-
-export default POST2 as FunctionComponent;
